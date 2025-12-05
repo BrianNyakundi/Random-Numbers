@@ -1,0 +1,14 @@
+************************************* Invoked: Thu Nov 20 00:41:21 2025
+[0] Arguments: C:\Users\btiar\AppData\Local\Temp\WinGet\MSYS2.MSYS2.20250830\msys2-x86_64-20250830.exe, install, --confirm-command, --root, C:\msys64
+[18] Operations sanity check succeeded.
+[32] Using metadata cache from "C:/Users/btiar/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[33] Found 0 cached items.
+[38] Loaded control script ":/metadata/installer-config/control_js"
+[39] TargetDirectoryInUse : Error : The directory you selected already exists and contains an installation. Choose a different target for installation.
+************************************* Invoked: Thu Nov 20 00:41:42 2025
+[0] Arguments: C:\Users\btiar\AppData\Local\Temp\WinGet\MSYS2.MSYS2.20250830\msys2-x86_64-20250830.exe, install, --confirm-command, --root, C:\msys64
+[20] Operations sanity check succeeded.
+[34] Using metadata cache from "C:/Users/btiar/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[37] Found 0 cached items.
+[42] Loaded control script ":/metadata/installer-config/control_js"
+[43] TargetDirectoryInUse : Error : The directory you selected already exists and contains an installation. Choose a different target for installation.
